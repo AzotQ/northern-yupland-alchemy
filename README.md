@@ -24,7 +24,7 @@
 
 - `GET /alchemy/sections` — секции; отбираем `kindCode === "northern"`.
 - `GET /alchemy/recipes?sectionId=…` — рецепты северных секций (сейчас, например, «Конюшни» / Stables).
-- `GET /alchemy/merge-history?status=completed&dateFrom=…&dateTo=…` — история крафтов с пагинацией (`limit` до 500, `offset`).
+- `GET /alchemy/merge-history/?status=completed` — история крафтов с пагинацией (`limit` до 500, `offset`). Фильтр по датам делается **на нашей стороне** (параметры `dateFrom`/`dateTo` у Sendler дают 500).
 
 ### Endpoint проекта
 
